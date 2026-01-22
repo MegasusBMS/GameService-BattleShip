@@ -1,0 +1,13 @@
+# Node modules
+node_modules/
+
+# npm
+npm-debug.log*
+package-lock.json
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
